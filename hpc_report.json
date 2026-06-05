@@ -1,0 +1,27 @@
+{
+    "project": "Lithium Battery Band Gap Prediction",
+    "model": "XGBoostRegressor",
+    "dataset_shape": [
+        86988,
+        11
+    ],
+    "features_used": [
+        "n_elements",
+        "contains_transition_metal",
+        "formation_energy_per_atom",
+        "energy_per_atom",
+        "density",
+        "volume"
+    ],
+    "performance": {
+        "r2_score": 0.9368109187269742,
+        "mae": 0.17225835787231994,
+        "rmse": 0.2487879189492614
+    },
+    "hpc_metrics": {
+        "training_time_sec": 3.8844518661499023,
+        "total_runtime_sec": 4.25046181678772,
+        "cpu_usage_percent": 0.0,
+        "memory_usage_mb": 394.36328125
+    }
+}
